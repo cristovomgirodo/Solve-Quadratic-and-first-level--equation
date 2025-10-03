@@ -52,7 +52,7 @@ class Quadratic_FirstLevel_Equation:
 					print('\t--[ [reals] Coefficients typed, Ok!]--\n')
 					
 				while self.coef_a == 0 and self.coef_b == 0 and self.coef_c == 0:
-					# new update in code. Lines: 55, 56, and 54.
+					# new update in code. Lines: 56, 57, and 58.
 					print('\n\t\t_|§|_	')
 					print('\t\t º>º ',' **[ Warning! ]**')
 					print('\t\t |-|','  --[ No exist this Quadratic Equation: 0*x² + 0*x + 0 = 0 ]--\n')
