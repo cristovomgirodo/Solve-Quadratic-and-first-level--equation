@@ -468,6 +468,6 @@ The **Changelog.md** will describe all the techniques of Python programming synt
 ```
 $ python3 RunAlgQuadratic_FirstLevel_Equation.py 
 ```     
+##### [Warning!]: small update in [codes]: RealsComplexRoots.py and AlgQuadratic_FirstLevel_Equation.py modules. Was necessary delete the '\' character in codes of the versions: 4.3 and 5.0 because of generate [error] in use of the files: RunRealsComplexRoots.py and RunAlgQuadratic_FirstLevel_Equation.py. All will duty follow using the same examples of the files: README.md and too viewExamples.pdf. Ok! 
 
-###### Re-edited in 20231211 by Cristovom A. Girodo ( Was receive the higher graduation in mathematics in the F.F.C.L. “Oswaldo Cruz” in São Paulo/SP).
-
+###### Re-edited in 20251503 by Cristovom A. Girodo ( Was receive the higher graduation in mathematics in the F.F.C.L. “Oswaldo Cruz” in São Paulo/SP).
